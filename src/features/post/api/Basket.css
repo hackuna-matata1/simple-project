@@ -1,0 +1,45 @@
+.basket-item{
+    display: flex;
+    flex-direction: column;
+    border: 1px black solid;
+    border-radius: 10px;
+    width: 150px;
+    height: 250px;
+    text-align: center;
+    gap: 10px;
+}
+.card{
+    height: 200px;
+}
+.basket-item img{
+    margin: auto;
+    width: 120px;
+}
+.plus{
+    font-size: 25px;
+    width: 25px;
+    border: 2px black solid;
+}
+.minus{
+    font-size: 25px;
+    width: 25px;
+    border: 2px black solid;
+}
+.quantity{
+    display: flex;
+    margin: auto;
+    gap: 15px;
+}
+.totalPrice{
+    font-size: 30px;
+}
+.all-buy{
+    margin-top: 10px;
+    width: 150px;
+    height: 40px;
+    border-radius: 15px;
+    border: 1px black solid;
+}
+.all-buy:hover{
+    background-color: rgb(0, 247, 0);
+  }

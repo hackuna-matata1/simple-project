@@ -1,0 +1,140 @@
+
+.LoginBox{
+    width: 500px;
+    height: 500px;
+    margin: auto;
+    text-align: center;
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+.LoginBox img{
+    width: 300px;
+    margin-bottom: 50px;
+    margin: 35px auto;
+}
+.LoginBox input{
+    width: 270px;
+    margin: auto;
+}
+.LoginButton{
+    width: 170px;
+    height: 35px;
+    border-radius: 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+
+.LoginUsername{
+    position: relative;
+    padding: 15px 0 0;
+    margin-top: 10px;
+    width: 50%;
+    margin: 30px auto;
+}
+.LoginInput_User{
+    font-family: inherit;
+  width: 100%;
+  border: 0;
+  border-bottom: 2px solid black;
+  outline: 0;
+  font-size: 1.3rem;
+  padding: 7px 0;
+  background: transparent;
+}
+.Label_Name{
+    position: absolute;
+    top: 0;
+    display: block;
+    transition: 0.2s;
+    font-size: 1rem;
+}
+.LoginPassword{
+    position: relative;
+    padding: 15px 0 0;
+    margin-top: 10px;
+    width: 50%;
+    margin: 30px auto;
+}
+.LoginInput_Password{
+    font-family: inherit;
+  width: 100%;
+  border: 0;
+  border-bottom: 2px solid black;
+  outline: 0;
+  font-size: 1.3rem;
+  padding: 7px 0;
+}
+.Label_Password{
+    position: absolute;
+    top: 0;
+    display: block;
+    transition: 0.2s;
+    font-size: 1rem;
+}
+/* -------------------------------------------------------------------------------------------------------------------------------- */
+
+
+.RegisterBox{
+    width: 500px;
+    height: 520px;
+    margin: auto;
+    text-align: center;
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+.RegisterBox img{
+    width: 300px;
+    margin-bottom: 50px;
+    margin: 35px auto;
+}
+.RegisterBox input{
+    width: 270px;
+    margin: auto;
+}
+.RegisterButton{
+    width: 170px;
+    height: 35px;
+    border-radius: 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+
+.RegisterUsername{
+    position: relative;
+    padding: 15px 0 0;
+    margin-top: 10px;
+    width: 50%;
+    margin: 30px auto;
+}
+.RegisterInput_User{
+    font-family: inherit;
+  width: 100%;
+  border: 0;
+  border-bottom: 2px solid black;
+  outline: 0;
+  font-size: 1.3rem;
+  padding: 7px 0;
+  background: transparent;
+}
+.RegisterPassword{
+    position: relative;
+    padding: 15px 0 0;
+    margin-top: 10px;
+    width: 50%;
+    margin: 30px auto;
+}
+.RegisterInput_Password{
+    font-family: inherit;
+  width: 100%;
+  border: 0;
+  border-bottom: 2px solid black;
+  outline: 0;
+  font-size: 1.3rem;
+  padding: 7px 0;
+}
+
+/* -------------------------------------------------------------------------------------------------------------------------------- */
